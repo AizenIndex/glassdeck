@@ -1,0 +1,36 @@
+# Build outputs
+.gradle/
+build/
+app/build/
+
+# Local SDK & machine-specific config
+local.properties
+
+# Release signing secrets (NEVER commit)
+*.jks
+*.keystore
+keystore.properties
+keystore/
+
+# Built APKs & release artifacts
+*.apk
+release/
+
+# Raw/working brand assets (keep docs/assets/ tracked)
+brand_assets/
+
+# Ensure app branding resources and docs/assets/ stay tracked (overrides parent *.png rule)
+!app/src/main/res/mipmap-*/
+!app/src/main/res/mipmap-*/*.png
+!app/src/main/res/drawable-*/
+!app/src/main/res/drawable-*/*.png
+!docs/assets/
+!docs/assets/**
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+*.iml

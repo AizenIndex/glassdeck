@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">GlassDeck</string>
+    <string name="inputs">Inputs</string>
+    <string name="settings">Settings</string>
+    <string name="menu">Menu</string>
+    <string name="no_inputs">No external inputs on this device</string>
+    <string name="a11y_label">GlassDeck Home &amp; Remote Service</string>
+    <string name="a11y_description">Redirects Home to GlassDeck, enables remote button remapping and branded button redirects, and provides the built-in mouse cursor toggle.</string>
+</resources>

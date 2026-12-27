@@ -1,0 +1,602 @@
+{
+  "themes": [
+    {
+      "id": "default",
+      "name": "Reset to Default",
+      "summary": "Restore the stock GlassDeck layout with a 5-app dock, 4-column grid, OLED pure black canvas, and neutral glass highlight.",
+      "features": [
+        "5-app centered dock & 4-column grid",
+        "OLED pure black background",
+        "Default neutral glass focus rim",
+        "Standard 95/255 wallpaper dim"
+      ],
+      "previewUrl": "",
+      "wallpaperUrl": "",
+      "presetWallpaper": "oled_black",
+      "columns": 4,
+      "dockCount": 5,
+      "dimAlpha": 95,
+      "accentColor": "",
+      "clockLayout": "classic_left",
+      "icon_only_buttons": false,
+      "show_inputs_pill": true,
+      "show_wifi_pill": true,
+      "dock_title": true,
+      "always_show_names": false,
+      "sky_intensity": 0,
+      "app_glow": true
+    },
+    {
+      "id": "aurora",
+      "name": "Aurora",
+      "summary": "Deep midnight aurora backdrop with cool cyan glass rim accents and balanced 4-column Apple TV spacing.",
+      "features": [
+        "CleanYourTV Aurora HD wallpaper",
+        "5-app dock & 4-column grid",
+        "Cyan (#38BDF8) glass focus rim",
+        "Compact top-bar clock & sky gradient"
+      ],
+      "previewUrl": "https://raw.githubusercontent.com/Gathin23/cleanyourtv/main/themes/aurora/screenshot.jpg",
+      "wallpaperUrl": "https://raw.githubusercontent.com/Gathin23/cleanyourtv/main/themes/aurora/wallpaper.jpg",
+      "presetWallpaper": "",
+      "columns": 4,
+      "dockCount": 5,
+      "dimAlpha": 70,
+      "accentColor": "#38BDF8",
+      "clockLayout": "compact_top",
+      "icon_only_buttons": false,
+      "sky_intensity": 35,
+      "app_glow": true
+    },
+    {
+      "id": "dock-glass",
+      "name": "Dock Glass",
+      "summary": "High-density 6-column layout with a 6-app frosted dock and slate midnight backdrop.",
+      "features": [
+        "6-app expanded dock & 6-column grid",
+        "Midnight Slate OLED dark canvas",
+        "Ice-blue (#7DD3FC) glass rim",
+        "Icon-only circular top-bar buttons"
+      ],
+      "previewUrl": "https://raw.githubusercontent.com/Gathin23/cleanyourtv/main/themes/dock-glass/screenshot.jpg",
+      "wallpaperUrl": "",
+      "presetWallpaper": "midnight_slate",
+      "columns": 6,
+      "dockCount": 6,
+      "dimAlpha": 60,
+      "accentColor": "#7DD3FC",
+      "dockBand": true,
+      "dock_glass": true,
+      "clockLayout": "compact_top",
+      "icon_only_buttons": true,
+      "app_glow": true
+    },
+    {
+      "id": "ambient-glass",
+      "name": "Ambient Glass",
+      "summary": "Crisp alpine landscape photography paired with a 5-column grid and mint-glass focus highlights.",
+      "features": [
+        "Swiss Alps ambient landscape wallpaper",
+        "5-app dock & 5-column grid",
+        "Mint (#A7F3D0) glass rim",
+        "Icon-only buttons & compact clock"
+      ],
+      "previewUrl": "https://raw.githubusercontent.com/Gathin23/cleanyourtv/main/themes/ambient-glass/screenshot.jpg",
+      "wallpaperUrl": "https://raw.githubusercontent.com/Gathin23/cleanyourtv/main/themes/ambient-glass/wallpapers/01-alps-switzerland.jpg",
+      "presetWallpaper": "",
+      "columns": 5,
+      "dockCount": 5,
+      "dimAlpha": 30,
+      "accentColor": "#A7F3D0",
+      "dock_glass": true,
+      "clockLayout": "compact_top",
+      "icon_only_buttons": true,
+      "sky_intensity": 35,
+      "app_glow": true
+    },
+    {
+      "id": "six-columns",
+      "name": "Six Columns",
+      "summary": "Compact 6-column pure black OLED layout built to show more apps per row without scrolling.",
+      "features": [
+        "6-app dock & 6-column grid",
+        "Pure OLED black background",
+        "Silver (#E2E8F0) crisp focus rim",
+        "Maximum tiles per screen"
+      ],
+      "previewUrl": "https://raw.githubusercontent.com/Gathin23/cleanyourtv/main/themes/six-columns/screenshot.jpg",
+      "wallpaperUrl": "",
+      "presetWallpaper": "oled_black",
+      "columns": 6,
+      "dockCount": 6,
+      "dimAlpha": 95,
+      "accentColor": "#E2E8F0",
+      "dockBand": false,
+      "clockLayout": "compact_top",
+      "icon_only_buttons": false,
+      "always_show_names": true,
+      "app_glow": false
+    },
+    {
+      "id": "retro",
+      "name": "Retro",
+      "summary": "Warm sunset-pixel horizon artwork with a 5-column grid and amber rim highlights.",
+      "features": [
+        "CleanYourTV Retro horizon wallpaper",
+        "5-app dock & 5-column grid",
+        "Warm Amber (#FBBF24) focus rim",
+        "Bold stacked clock & icon-only pills"
+      ],
+      "previewUrl": "https://raw.githubusercontent.com/Gathin23/cleanyourtv/main/themes/retro/screenshot.jpg",
+      "wallpaperUrl": "https://raw.githubusercontent.com/Gathin23/cleanyourtv/main/themes/retro/wallpapers/6am_4pm.jpg",
+      "presetWallpaper": "",
+      "columns": 5,
+      "dockCount": 5,
+      "dimAlpha": 35,
+      "accentColor": "#FBBF24",
+      "clockLayout": "bold_stacked",
+      "icon_only_buttons": true,
+      "sky_intensity": 55,
+      "app_glow": true
+    },
+    {
+      "id": "cinematic",
+      "name": "Cinematic",
+      "summary": "Theater-inspired backdrop with a 6-app dock, 6-column grid, and lavender glass edge.",
+      "features": [
+        "CleanYourTV Cinematic wallpaper",
+        "6-app dock & 6-column grid",
+        "Soft Violet (#C4B5FD) glass rim",
+        "Centered hero clock & icon-only pills"
+      ],
+      "previewUrl": "https://raw.githubusercontent.com/Gathin23/cleanyourtv/main/themes/cinematic/screenshot.jpg",
+      "wallpaperUrl": "https://raw.githubusercontent.com/Gathin23/cleanyourtv/main/themes/cinematic/wallpaper.jpg",
+      "presetWallpaper": "",
+      "columns": 6,
+      "dockCount": 6,
+      "dimAlpha": 25,
+      "accentColor": "#C4B5FD",
+      "clockLayout": "centered_hero",
+      "icon_only_buttons": true,
+      "dock_title": true,
+      "app_glow": true
+    },
+    {
+      "id": "glass",
+      "name": "Glass",
+      "summary": "Signature frosted glass styling with a 6-app dock, classic 4-column grid, and sky-blue rim.",
+      "features": [
+        "CleanYourTV Glass signature wallpaper",
+        "6-app dock & 4-column grid",
+        "Sky-blue (#93C5FD) glass focus rim",
+        "Balanced 45/255 contrast scrim"
+      ],
+      "previewUrl": "https://raw.githubusercontent.com/Gathin23/cleanyourtv/main/themes/glass/screenshot.jpg",
+      "wallpaperUrl": "https://raw.githubusercontent.com/Gathin23/cleanyourtv/main/themes/glass/wallpaper.jpg",
+      "presetWallpaper": "",
+      "columns": 4,
+      "dockCount": 6,
+      "dimAlpha": 45,
+      "accentColor": "#93C5FD",
+      "dock_glass": true,
+      "clockLayout": "centered_hero",
+      "icon_only_buttons": false,
+      "app_glow": true
+    },
+    {
+      "id": "pure-black",
+      "name": "Pure Black",
+      "summary": "Minimalist 4-app dock and 4-column OLED pure black layout with crisp white focus trim.",
+      "features": [
+        "4-app dock & 4-column large tiles",
+        "True #000000 OLED black",
+        "Pure white (#FFFFFF) focus rim",
+        "Zero background clutter"
+      ],
+      "previewUrl": "https://raw.githubusercontent.com/Gathin23/cleanyourtv/main/themes/pure-black/screenshot.jpg",
+      "wallpaperUrl": "",
+      "presetWallpaper": "oled_black",
+      "columns": 4,
+      "dockCount": 4,
+      "dimAlpha": 95,
+      "accentColor": "#FFFFFF",
+      "dockBand": false,
+      "clockLayout": "minimal_right",
+      "icon_only_buttons": false,
+      "app_glow": false
+    },
+    {
+      "id": "glass-gallery",
+      "name": "Glass Gallery",
+      "summary": "Ultra-wide 7-app dock and 7-column dense grid over abstract tidal gallery art.",
+      "features": [
+        "7-app dock & 7-column grid",
+        "Tidal Gallery abstract wallpaper",
+        "Aqua (#67E8F9) glass focus rim",
+        "Compact top clock & icon-only pills"
+      ],
+      "previewUrl": "https://raw.githubusercontent.com/Gathin23/cleanyourtv/main/themes/glass-gallery/screenshot.jpg",
+      "wallpaperUrl": "https://raw.githubusercontent.com/Gathin23/cleanyourtv/main/themes/glass-gallery/wallpapers/01-tidal.jpg",
+      "presetWallpaper": "",
+      "columns": 7,
+      "dockCount": 7,
+      "dimAlpha": 40,
+      "accentColor": "#67E8F9",
+      "clockLayout": "compact_top",
+      "icon_only_buttons": true,
+      "app_glow": true
+    }
+  ],
+  "addons": [
+    {
+      "id": "mod_weather",
+      "type": "module",
+      "name": "Weather (Open-Meteo)",
+      "category": "Built-in Module • Live Data",
+      "packageName": "builtin.weather",
+      "summary": "Live local weather chip on Home powered by free Open-Meteo (no API key) with automatic IP city detection, US AQI, and 3-day forecast.",
+      "features": [
+        "Automatic IP location detection (cached 30 min)",
+        "Refreshes only while Home screen is visible",
+        "Current temp, humidity, wind & feels-like card",
+        "US Air Quality Index (AQI) + 3-day forecast"
+      ],
+      "previewUrl": "",
+      "githubRepo": "",
+      "apkUrl": ""
+    },
+    {
+      "id": "mod_capacity_stats",
+      "type": "module",
+      "name": "Capacity Stats",
+      "category": "Built-in Module • System",
+      "packageName": "builtin.capacity_stats",
+      "summary": "Compact live RAM and internal storage pill on Home with a detailed hardware & memory breakdown dialog on click.",
+      "features": [
+        "Live RAM used / total readout",
+        "Internal storage free / total readout",
+        "Device model, Fire OS / Android SDK & uptime",
+        "Zero background drain when Home is closed"
+      ],
+      "previewUrl": "",
+      "githubRepo": "",
+      "apkUrl": ""
+    },
+    {
+      "id": "mod_sleep_timer",
+      "type": "module",
+      "name": "Sleep Timer",
+      "category": "Built-in Module • Utility",
+      "packageName": "builtin.sleep_timer",
+      "summary": "Countdown sleep timer pill (15m–120m) with a 1-minute warning dialog, +15 min extend button, media pause, and black-screen sleep mode.",
+      "features": [
+        "Quick picker: 15m, 30m, 45m, 60m, 90m, 120m, Off",
+        "Live MM:SS countdown pill on Home",
+        "1-minute warning card with +15 min button",
+        "Pauses media and enters OLED black sleep mode"
+      ],
+      "previewUrl": "",
+      "githubRepo": "",
+      "apkUrl": ""
+    },
+    {
+      "id": "mod_brightness",
+      "type": "module",
+      "name": "Brightness & Night Mode",
+      "category": "Built-in Module • Display",
+      "packageName": "builtin.brightness",
+      "summary": "Launcher screen dimmer overlay (0%, 25%, 50%, 70%) plus optional warm amber Night Mode tint with 1-press reset to normal.",
+      "features": [
+        "4 instant dim levels: 0%, 25%, 50%, 70%",
+        "Optional warm amber Night Mode eye-comfort tint",
+        "Works directly on OLED & LED Fire TV panels",
+        "1-press reset back to normal brightness"
+      ],
+      "previewUrl": "",
+      "githubRepo": "",
+      "apkUrl": ""
+    },
+    {
+      "id": "mod_quiet_hours",
+      "type": "module",
+      "name": "Quiet Hours (Volume Cap)",
+      "category": "Built-in Module • Audio",
+      "packageName": "builtin.quiet_hours",
+      "summary": "Enforces a maximum media volume cap (30%–60%) using AudioManager so late-night TV never blasts unexpectedly.",
+      "features": [
+        "Choose cap: Off, 30%, 40%, 50%, or 60%",
+        "Instant AudioManager STREAM_MUSIC clamping",
+        "Automatically prevents volume spikes while active",
+        "Compact status chip on Home"
+      ],
+      "previewUrl": "",
+      "githubRepo": "",
+      "apkUrl": ""
+    },
+    {
+      "id": "mod_headphones",
+      "type": "module",
+      "name": "Bluetooth Headphones",
+      "category": "Built-in Module • Audio",
+      "packageName": "builtin.headphones",
+      "summary": "Quick view of paired Bluetooth audio devices with a 1-click shortcut to Fire TV Remotes & Bluetooth settings.",
+      "features": [
+        "Lists bonded Bluetooth headphones & speakers",
+        "Graceful permission & adapter handling",
+        "1-click shortcut to Fire TV Bluetooth settings",
+        "Zero background polling"
+      ],
+      "previewUrl": "",
+      "githubRepo": "",
+      "apkUrl": ""
+    },
+    {
+      "id": "mod_photo_saver",
+      "type": "module",
+      "name": "Photo Slideshow Screensaver",
+      "category": "Built-in Module • Screensaver",
+      "packageName": "builtin.photo_saver",
+      "summary": "Smoothly crossfades local images from /sdcard/Pictures/ (or built-in/theme wallpapers if empty) with an optional corner clock.",
+      "features": [
+        "Reads /sdcard/Pictures/ & GlassWallpapers",
+        "Falls back to bundled & theme wallpapers",
+        "Optional minimalist corner clock toggle",
+        "Press any remote key to exit instantly"
+      ],
+      "previewUrl": "",
+      "githubRepo": "",
+      "apkUrl": ""
+    },
+    {
+      "id": "mod_clock_saver",
+      "type": "module",
+      "name": "Floating Clock Screensaver",
+      "category": "Built-in Module • Screensaver",
+      "packageName": "builtin.clock_saver",
+      "summary": "Pure OLED black burn-in-safe drifting clock screensaver with 1-click launch and optional 5-minute idle auto-trigger.",
+      "features": [
+        "True #000000 OLED black background",
+        "Gently drifts position every 20s to prevent burn-in",
+        "Optional 5-minute idle auto-launch on Home",
+        "Press any remote key to wake immediately"
+      ],
+      "previewUrl": "",
+      "githubRepo": "",
+      "apkUrl": ""
+    },
+    {
+      "id": "mod_ambient_glow",
+      "type": "module",
+      "name": "Ambient App-Glow",
+      "category": "Built-in Module • Visual",
+      "packageName": "builtin.ambient_glow",
+      "summary": "Dynamic radial glow behind the dock tinted with the dominant color of the currently focused app icon or banner.",
+      "features": [
+        "Matches focused app's dominant color smoothly",
+        "Transitions with fluid 500ms color animation",
+        "Toggleable anytime from the Home widget chip",
+        "Works seamlessly on black & wallpaper themes"
+      ],
+      "previewUrl": "",
+      "githubRepo": "",
+      "apkUrl": ""
+    },
+    {
+      "id": "mod_ram_cleaner",
+      "type": "module",
+      "name": "RAM & Storage Cleaner",
+      "category": "Built-in Module • System",
+      "packageName": "builtin.ram_cleaner",
+      "summary": "One-tap background RAM booster and safe internal storage cleaner for downloaded APKs, cache, and large user files.",
+      "features": [
+        "Clears idle background apps (protects GlassDeck & Fire OS)",
+        "Reports live freed MB and remaining free RAM",
+        "Scans APKs, Downloads, Pictures, Movies, DCIM & cache",
+        "Quick shortcut to Fire OS Manage Installed Apps"
+      ],
+      "previewUrl": "",
+      "githubRepo": "",
+      "apkUrl": ""
+    },
+    {
+      "id": "nes-retro",
+      "type": "apk",
+      "name": "NES Retro",
+      "category": "Gaming & Emulation",
+      "packageName": "io.github.udhaykumarbala.retro",
+      "summary": "CleanYourTV's built-in NES emulation module with D-pad & gamepad support for classic 8-bit ROMs right on Fire TV.",
+      "features": [
+        "Libretro FCEUmm NES core built in",
+        "TV remote D-pad & Bluetooth controller ready",
+        "Save states and smooth 60fps scaling",
+        "Works offline with ROMs transferred via LocalSend"
+      ],
+      "previewUrl": "https://opengraph.githubassets.com/1/udhaykumarbala/tv-vibehack-retro",
+      "githubRepo": "udhaykumarbala/tv-vibehack-retro",
+      "apkUrl": "https://github.com/udhaykumarbala/tv-vibehack-retro/releases/latest/download/retro-release.apk"
+    },
+    {
+      "id": "smarttube",
+      "name": "SmartTube",
+      "category": "Streaming",
+      "packageName": "org.smarttube.stable",
+      "altPackages": [
+        "org.smarttube.beta",
+        "com.teamsmart.videomanager.tv"
+      ],
+      "summary": "Ad-free open-source YouTube client built specifically for Android TV and Fire TV remotes.",
+      "features": [
+        "Zero pre-roll or mid-roll ads",
+        "SponsorBlock & DeArrow integration",
+        "4K 60fps HDR playback & speed controls",
+        "No Google Play Services required"
+      ],
+      "previewUrl": "https://opengraph.githubassets.com/1/yuliskov/SmartTube",
+      "githubRepo": "yuliskov/SmartTube",
+      "apkUrl": "https://github.com/yuliskov/SmartTube/releases/latest/download/SmartTube_stable_32.99_armeabi-v7a.apk"
+    },
+    {
+      "id": "aerial-views",
+      "name": "Aerial Views",
+      "category": "Screensaver",
+      "packageName": "com.neilturner.aerialviews",
+      "summary": "Apple TV-style 4K HDR aerial video screensaver featuring stunning drone footage from around the world.",
+      "features": [
+        "4K Dolby Vision / HDR Apple & community videos",
+        "Optional clock, date, and location overlays",
+        "Supports local SMB/NFS video folders",
+        "Skip & speed controls with TV D-pad"
+      ],
+      "previewUrl": "https://opengraph.githubassets.com/1/theothernt/AerialViews",
+      "githubRepo": "theothernt/AerialViews",
+      "apkUrl": "https://github.com/theothernt/AerialViews/releases/download/1.9.1/aerial-views-1.9.1.apk"
+    },
+    {
+      "id": "localsend",
+      "name": "LocalSend",
+      "category": "Utilities & Transfer",
+      "packageName": "org.localsend.localsend_app",
+      "summary": "AirDrop-style local Wi-Fi file sharing to send wallpapers, APKs, videos, and ROMs from your phone or PC to Fire TV.",
+      "features": [
+        "Fast local Wi-Fi transfer with no internet needed",
+        "Send wallpapers straight to /Pictures/GlassWallpapers",
+        "Cross-platform: Android, iOS, Windows, macOS, Linux",
+        "End-to-end TLS encrypted transfers"
+      ],
+      "previewUrl": "https://opengraph.githubassets.com/1/localsend/localsend",
+      "githubRepo": "localsend/localsend",
+      "apkUrl": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm32v7.apk"
+    },
+    {
+      "id": "tv-bro",
+      "name": "TV Bro",
+      "category": "Browser",
+      "packageName": "com.phlox.tvwebbrowser",
+      "summary": "Lightweight web browser designed from the ground up for TV remote D-pad navigation with a virtual cursor.",
+      "features": [
+        "Built-in D-pad cursor & tab switcher",
+        "Integrated ad blocker & popup protection",
+        "Download manager for direct APK & media files",
+        "Voice search & bookmarks support"
+      ],
+      "previewUrl": "https://opengraph.githubassets.com/1/truefedex/tv-bro",
+      "githubRepo": "truefedex/tv-bro",
+      "apkUrl": "https://github.com/truefedex/tv-bro/releases/download/v3.2.0/tvbro-3.2.0-generic-geckoIncluded-armeabi-v7a.apk"
+    },
+    {
+      "id": "nova-player",
+      "name": "Nova Video Player",
+      "category": "Media Player",
+      "packageName": "org.courville.nova",
+      "summary": "Open-source local and network media player with Leanback UI, SMB/UPnP streaming, and automatic movie/TV posters.",
+      "features": [
+        "Plays USB, SMB, FTP, SFTP, WebDAV & UPnP media",
+        "Automatic TMDB posters, metadata & subtitles",
+        "Hardware-accelerated HEVC/AV1/AC3/DTS playback",
+        "Clean TV-first Leanback interface"
+      ],
+      "previewUrl": "https://opengraph.githubassets.com/1/nova-video-player/aos-AVP",
+      "githubRepo": "nova-video-player/aos-AVP",
+      "apkUrl": "https://github.com/nova-video-player/aos-AVP/releases/download/v6.6.16/org.courville.nova-2678156-6.6.16-20261218.2236-universal-release.apk"
+    },
+    {
+      "id": "jellyfin-tv",
+      "name": "Jellyfin TV",
+      "category": "Media Server",
+      "packageName": "org.jellyfin.androidtv",
+      "summary": "Official open-source Jellyfin client built for Android TV and Fire TV to stream your own movies, shows, and music.",
+      "features": [
+        "Direct Play HEVC, AV1 & surround sound audio",
+        "Clean Leanback TV interface with remote navigation",
+        "No subscriptions or tracking",
+        "Supports multi-user libraries & Live TV"
+      ],
+      "previewUrl": "https://opengraph.githubassets.com/1/jellyfin/jellyfin-androidtv",
+      "githubRepo": "jellyfin/jellyfin-androidtv",
+      "apkUrl": ""
+    },
+    {
+      "id": "cloudstream",
+      "name": "CloudStream",
+      "category": "Streaming",
+      "packageName": "com.lagradost.cloudstream3",
+      "altPackages": [
+        "com.lagradost.cloudstream3.prerelease"
+      ],
+      "summary": "Open-source extensible media streaming and downloading app with full Android TV / Fire TV remote support.",
+      "features": [
+        "TV-friendly Leanback layout",
+        "Built-in video player with subtitles & speed control",
+        "Supports community extension repositories",
+        "Ad-free open-source experience"
+      ],
+      "previewUrl": "https://opengraph.githubassets.com/1/recloudstream/cloudstream",
+      "githubRepo": "recloudstream/cloudstream",
+      "apkUrl": ""
+    },
+    {
+      "id": "lemuroid",
+      "name": "Lemuroid",
+      "category": "Gaming & Emulation",
+      "packageName": "com.swordfish.lemuroid",
+      "summary": "All-in-one open-source retro game emulator powered by Libretro supporting NES, SNES, GBA, PSX, N64, and more.",
+      "features": [
+        "Auto-saves, save states & fast-forward",
+        "Designed for TVs with Bluetooth gamepads",
+        "Scans local ROM folders automatically",
+        "Clean, lightweight Leanback UI"
+      ],
+      "previewUrl": "https://opengraph.githubassets.com/1/Swordfish90/Lemuroid",
+      "githubRepo": "Swordfish90/Lemuroid",
+      "apkUrl": ""
+    },
+    {
+      "id": "mpv-android",
+      "name": "mpv-android",
+      "category": "Media Player",
+      "packageName": "is.xyz.mpv",
+      "summary": "Fast, minimalist open-source video player based on libmpv with strong format and subtitle support.",
+      "features": [
+        "Plays almost any codec & container smoothly",
+        "Hardware decoding & crisp SSA/ASS subtitles",
+        "Supports HTTP/SMB stream URLs",
+        "Tiny footprint, zero bloat"
+      ],
+      "previewUrl": "https://opengraph.githubassets.com/1/mpv-android/mpv-android",
+      "githubRepo": "mpv-android/mpv-android",
+      "apkUrl": ""
+    },
+    {
+      "id": "newpipe",
+      "name": "NewPipe",
+      "category": "Streaming",
+      "packageName": "org.schabi.newpipe",
+      "summary": "Lightweight open-source privacy-first YouTube & PeerTube frontend without ads or Google Play Services.",
+      "features": [
+        "Zero ads, no login required",
+        "Background playback & audio-only mode",
+        "Local subscriptions & playlists",
+        "Works cleanly on Fire TV"
+      ],
+      "previewUrl": "https://opengraph.githubassets.com/1/TeamNewPipe/NewPipe",
+      "githubRepo": "TeamNewPipe/NewPipe",
+      "apkUrl": ""
+    },
+    {
+      "id": "obtainium",
+      "name": "Obtainium",
+      "category": "Utilities & Transfer",
+      "packageName": "dev.imranr.obtainium",
+      "summary": "Keep all your sideloaded GitHub apps updated directly from their official release pages with one tool.",
+      "features": [
+        "Tracks latest APKs straight from GitHub releases",
+        "Automatic update notifications",
+        "No third-party app store needed",
+        "Open-source & privacy friendly"
+      ],
+      "previewUrl": "https://opengraph.githubassets.com/1/ImranR98/Obtainium",
+      "githubRepo": "ImranR98/Obtainium",
+      "apkUrl": ""
+    }
+  ]
+}
