@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="228" height="34" viewBox="0 0 228 34" role="img" aria-label="BUY ME A COFFEE: Support">
+  <title>BUY ME A COFFEE: Support</title>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a2433" />
+      <stop offset="100%" stop-color="#101722" />
+    </linearGradient>
+    <linearGradient id="goldBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe438" />
+      <stop offset="100%" stop-color="#f5c800" />
+    </linearGradient>
+    <linearGradient id="sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="border" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b949e" stop-opacity="0.34" />
+      <stop offset="65%" stop-color="#ffdd00" stop-opacity="0.58" />
+      <stop offset="100%" stop-color="#ffdd00" stop-opacity="0.82" />
+    </linearGradient>
+    <clipPath id="clip">
+      <rect x="0.75" y="0.75" width="226.5" height="32.5" rx="9" ry="9" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect x="0.75" y="0.75" width="226.5" height="32.5" fill="url(#bg)" />
+    <rect x="154" y="0.75" width="73.25" height="32.5" fill="url(#goldBg)" />
+    <rect x="0.75" y="0.75" width="226.5" height="16" fill="url(#sheen)" />
+    <line x1="154" y1="1" x2="154" y2="33" stroke="#ffdd00" stroke-opacity="0.45" stroke-width="1" />
+    <g transform="translate(12, 10)" fill="none" stroke="#ffdd00" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M2.2 5.4h7.4v4.1a3.1 3.1 0 0 1-3.1 3.1H5.3a3.1 3.1 0 0 1-3.1-3.1V5.4Z" />
+      <path d="M9.6 6.2h1.3a1.7 1.7 0 0 1 0 3.4H9.6" />
+      <path d="M4.2 3.1c0-.7.5-.9.5-1.6" />
+      <path d="M7.3 3.1c0-.7.5-.9.5-1.6" />
+    </g>
+    <text x="93" y="21" text-anchor="middle" fill="#e2e8f0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.7">BUY ME A COFFEE</text>
+    <text x="191" y="21" text-anchor="middle" fill="#111822" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.2">Support</text>
+  </g>
+  <rect x="0.75" y="0.75" width="226.5" height="32.5" rx="9" ry="9" fill="none" stroke="url(#border)" stroke-width="1.1" />
+</svg>

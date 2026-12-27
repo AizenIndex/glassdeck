@@ -1,7 +1,7 @@
 <div align="center">
 
   <a href="https://github.com/AizenIndex/glassdeck">
-    <img src="docs/assets/glassdeck-banner.png" alt="GlassDeck — Frosted-Glass Home Launcher for Fire OS 7 &amp; Android TV" width="880" />
+    <img src="docs/assets/glassdeck-banner-v2.png" alt="GlassDeck — Frosted-Glass Home Launcher for Fire OS 7 &amp; Android TV" width="880" />
   </a>
 
   <br />
@@ -12,20 +12,17 @@
 
   <p>
     <a href="https://github.com/AizenIndex/glassdeck/releases/latest">
-      <img src="https://img.shields.io/github/v/release/AizenIndex/glassdeck?style=for-the-badge&amp;logo=github&amp;color=58a6ff&amp;label=Release" alt="Latest Release" />
+      <img src="docs/assets/badges/release.svg" alt="Release: v1.0.0" height="34" />
+    </a>
+    <img src="docs/assets/badges/platform.svg" alt="Platform: Fire OS 7 • Android TV" height="34" />
+    <a href="LICENSE">
+      <img src="docs/assets/badges/license.svg" alt="License: GPL-3.0" height="34" />
     </a>
     <a href="https://github.com/AizenIndex/glassdeck/releases">
-      <img src="https://img.shields.io/github/downloads/AizenIndex/glassdeck/total?style=for-the-badge&amp;logo=android&amp;logoColor=white&amp;color=3fb950&amp;label=Downloads" alt="Total Downloads" />
-    </a>
-    <img src="https://img.shields.io/badge/Platform-Fire%20OS%207%20%7C%20Android%20TV-ff9900?style=for-the-badge&amp;logo=amazonfiretv&amp;logoColor=white" alt="Platform: Fire OS 7 | Android TV" />
-    <a href="LICENSE">
-      <img src="https://img.shields.io/github/license/AizenIndex/glassdeck?style=for-the-badge&amp;color=8957e5&amp;label=License" alt="License: GPL-3.0" />
-    </a>
-    <a href="https://github.com/AizenIndex/glassdeck/stargazers">
-      <img src="https://img.shields.io/github/stars/AizenIndex/glassdeck?style=for-the-badge&amp;color=e3b341&amp;label=Stars" alt="GitHub Stars" />
+      <img src="docs/assets/badges/ota.svg" alt="Updates: GitHub OTA" height="34" />
     </a>
     <a href="https://buymeacoffee.com/aizenindex">
-      <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Buy Me a Coffee" />
+      <img src="docs/assets/badges/coffee.svg" alt="Buy Me a Coffee: Support" height="34" />
     </a>
   </p>
 
@@ -53,7 +50,7 @@
 ## 🎬 Visual Tour
 
 <div align="center">
-  <img src="docs/assets/glassdeck-showcase.gif" alt="GlassDeck UI Showcase — Home, Themes, Add-ons, Settings, Storage Cleaner, and Remote &amp; Cursor" width="854" />
+  <img src="docs/assets/glassdeck-showcase-v2.gif" alt="GlassDeck UI Showcase — Home, Themes, Add-ons, Settings, Storage Cleaner, and Remote &amp; Cursor" width="854" />
   <br />
   <sub><em>Looping preview across all 6 core GlassDeck screens (Home, Themes, Add-ons, Settings, Storage Cleaner, and Remote &amp; Cursor).</em></sub>
 </div>
@@ -208,7 +205,7 @@ On Windows PowerShell, run `.\gradlew.bat assembleDebug`. The compiled APK is wr
   <br /><br />
 
   <a href="https://buymeacoffee.com/aizenindex">
-    <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Buy Me a Coffee" />
+    <img src="docs/assets/badges/coffee.svg" alt="Buy Me a Coffee: Support" height="34" />
   </a>
 
   <br /><br />
