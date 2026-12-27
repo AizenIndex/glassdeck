@@ -1,34 +1,68 @@
 <div align="center">
-  <img src="docs/assets/glassdeck-banner.png" alt="GlassDeck Banner" width="100%" />
 
-  <p><strong>A sleek, frosted-glass home launcher engineered for Fire OS 7 &amp; Android TV.</strong></p>
+  <a href="https://github.com/AizenIndex/glassdeck">
+    <img src="docs/assets/glassdeck-banner.png" alt="GlassDeck — Frosted-Glass Home Launcher for Fire OS 7 &amp; Android TV" width="880" />
+  </a>
+
+  <br />
+
+  <img src="docs/assets/animated-tagline.svg" alt="Frosted-Glass UI for Fire OS 7 &amp; Android TV • Parallel Add-ons Store with Pause &amp; Resume • Built-in RAM Booster &amp; Storage Cleaner • 60fps Air Mouse, Remote Remapper &amp; GitHub OTA" width="880" />
+
+  <br /><br />
 
   <p>
-    <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg?style=flat-square" alt="License: GPLv3" /></a>
-    <a href="https://github.com/AizenIndex/glassdeck/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/Release-v1.0.0-00B4D8.svg?style=flat-square" alt="Release: v1.0.0" /></a>
-    <img src="https://img.shields.io/badge/Platform-Fire%20OS%207%20%2F%20Android%20TV-2D3748.svg?style=flat-square" alt="Platform: Fire OS 7 / Android TV" />
-    <a href="https://buymeacoffee.com/aizenindex"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-aizenindex-FFDD00.svg?style=flat-square&amp;logo=buy-me-a-coffee&amp;logoColor=000000" alt="Buy Me a Coffee" /></a>
+    <a href="https://github.com/AizenIndex/glassdeck/releases/latest">
+      <img src="https://img.shields.io/github/v/release/AizenIndex/glassdeck?style=for-the-badge&amp;logo=github&amp;color=58a6ff&amp;label=Release" alt="Latest Release" />
+    </a>
+    <a href="https://github.com/AizenIndex/glassdeck/releases">
+      <img src="https://img.shields.io/github/downloads/AizenIndex/glassdeck/total?style=for-the-badge&amp;logo=android&amp;logoColor=white&amp;color=3fb950&amp;label=Downloads" alt="Total Downloads" />
+    </a>
+    <img src="https://img.shields.io/badge/Platform-Fire%20OS%207%20%7C%20Android%20TV-ff9900?style=for-the-badge&amp;logo=amazonfiretv&amp;logoColor=white" alt="Platform: Fire OS 7 | Android TV" />
+    <a href="LICENSE">
+      <img src="https://img.shields.io/github/license/AizenIndex/glassdeck?style=for-the-badge&amp;color=8957e5&amp;label=License" alt="License: GPL-3.0" />
+    </a>
+    <a href="https://github.com/AizenIndex/glassdeck/stargazers">
+      <img src="https://img.shields.io/github/stars/AizenIndex/glassdeck?style=for-the-badge&amp;color=e3b341&amp;label=Stars" alt="GitHub Stars" />
+    </a>
+    <a href="https://buymeacoffee.com/aizenindex">
+      <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Buy Me a Coffee" />
+    </a>
   </p>
+
+  <p>
+    <a href="#-key-features"><strong>Features</strong></a> &nbsp;&bull;&nbsp;
+    <a href="#-visual-tour"><strong>Visual Tour</strong></a> &nbsp;&bull;&nbsp;
+    <a href="#-installation--fire-os-7-setup"><strong>Installation</strong></a> &nbsp;&bull;&nbsp;
+    <a href="#-release-verification"><strong>Verification</strong></a> &nbsp;&bull;&nbsp;
+    <a href="#-building-from-source"><strong>Build</strong></a> &nbsp;&bull;&nbsp;
+    <a href="#-support--credits"><strong>Support</strong></a>
+  </p>
+
 </div>
 
----
+<br />
 
-**GlassDeck** is a lightweight, fast, and customizable frosted-glass home screen launcher built for unrooted **Amazon Fire TV (Fire OS 7)** and **Android TV (Android 8.0+)** devices. It pairs a calm, ad-free home experience with a built-in Themes & Add-ons Store, parallel APK downloader, internal storage cleaner, 4-button remote remapper, 60fps air mouse cursor, and one-click backup & restore.
+<p align="center">
+  <strong>GlassDeck</strong> is a lightweight, fast, ad-free frosted-glass home launcher engineered for unrooted <strong>Amazon Fire TV (Fire OS 7)</strong> and <strong>Android TV (Android 8.0+)</strong> devices — combining calm glassmorphism with a parallel Themes &amp; Add-ons Store, built-in RAM booster, storage cleaner, remote remapper, 60fps air mouse, backup &amp; restore, and GitHub OTA updates.
+</p>
 
-## Key Features
+<div align="center">
+  <img src="docs/assets/glass-divider.svg" alt="" width="880" />
+</div>
 
-- **Frosted Glass UI & Dynamic Theme Engine** — Translucent glass dock, crisp Outfit typography, customizable top-bar styles, and bundled + live GitHub community themes with exact-fit rounded previews.
-- **Parallel Background Add-ons & Themes Store** — Up to 3 concurrent downloads with per-item **Pause / Resume** (HTTP `Range` support across redirects), **Cancel**, and persistent APK storage in `Download/GlassDeck/apks/`.
-- **Built-in Utility Modules & Widgets** — On-demand Home widgets with zero overhead when disabled: **Weather** (powered by Open-Meteo & GeoNames), **Brightness & Night Dimmer**, **Audio Output**, **Quiet Hours**, **Sleep Timer**, **Photo & Clock Screensavers**, **Ambient App-Glow**, and **RAM Booster**.
-- **Internal Storage Cleaner** — Live `StatFs` usage bar, categorized space breakdown, largest-file cleanup, downloaded APK & GlassDeck cache cleaner, and a direct shortcut to Fire OS App Manager.
-- **4-Button Remote Remapper + Long-Press Menu (`≡`) 0-Flash Home** — Remap Fire TV remote shortcut buttons to any installed app or action, and use **Long-Press Menu (`≡`)** for instant, zero-flash return to GlassDeck alongside a pre-attached Home cover.
-- **60fps Air Mouse Cursor** — Built-in floating pointer for sideloaded non-TV apps with **`2× Play/Pause`** quick toggle, **Long-Press OK**, and **Smart Scroll**.
-- **One-Click Backup & Restore** — Save and restore your layout, preferences, dock order, and module configuration to `Download/GlassDeck/glassdeck-backup.json`.
-- **Direct GitHub Releases OTA Self-Updater** — Silent 24-hour update check against `AizenIndex/glassdeck` releases with a subtle indicator badge and in-app download & install.
+## 🎬 Visual Tour
 
----
+<div align="center">
+  <img src="docs/assets/glassdeck-showcase.gif" alt="GlassDeck UI Showcase — Home, Themes, Add-ons, Settings, Storage Cleaner, and Remote &amp; Cursor" width="854" />
+  <br />
+  <sub><em>Looping preview across all 6 core GlassDeck screens (Home, Themes, Add-ons, Settings, Storage Cleaner, and Remote &amp; Cursor).</em></sub>
+</div>
 
-## Screenshots
+<br />
+
+<details>
+  <summary><strong>View Full 1080p Screenshot Gallery (6 Screens)</strong></summary>
+  <br />
 
 | Home Screen | Store — Themes |
 | :---: | :---: |
@@ -38,11 +72,37 @@
 | **Internal Storage Cleaner** | **Remote & Cursor Settings** |
 | ![Internal Storage Cleaner](docs/screenshots/05-storage-cleaner.png) | ![Remote & Cursor Settings](docs/screenshots/06-remote-cursor.png) |
 
----
+</details>
 
-## Installation & Fire OS 7 Setup
+<br />
 
-Download `GlassDeck-v1.0.0.apk` from the [**v1.0.0 Release**](https://github.com/AizenIndex/glassdeck/releases/tag/v1.0.0), connect to your Fire TV over ADB, and run:
+<div align="center">
+  <img src="docs/assets/glass-divider.svg" alt="" width="880" />
+</div>
+
+## ✨ Key Features
+
+| Feature | What You Get |
+| :--- | :--- |
+| **🎨 Frosted-Glass UI &amp; Dynamic Themes** | Translucent glass dock, crisp **Outfit** typography, customizable top-bar styles, and bundled + live GitHub community themes with exact-fit rounded previews and one-tap reset. |
+| **⚡ Parallel Add-ons &amp; Themes Store** | Up to **3 concurrent background downloads** with per-item **Pause / Resume** (HTTP `Range` support across redirects), **Cancel**, and persistent APK storage in `Download/GlassDeck/apks/`. |
+| **🧩 On-Demand Utility Widgets** | Lightweight Home widgets with zero overhead when disabled: **Weather** (Open-Meteo &amp; GeoNames), **Brightness &amp; Night Dimmer**, **Audio Output**, **Quiet Hours**, **Sleep Timer**, **Photo &amp; Clock Screensavers**, and **Ambient App-Glow**. |
+| **🧹 RAM Booster &amp; Storage Cleaner** | One-tap **RAM Booster** on the Home bar plus a full **Internal Storage Cleaner** with live `StatFs` usage bar, categorized breakdown, largest-file cleanup, APK/cache cleaner, and direct Fire OS App Manager shortcut. |
+| **🎮 Remote Remapper &amp; 0-Flash Home** | **4-button Fire TV remote remapper** targeting any installed app or action, paired with **Long-Press Menu (`≡`)** for instant, **0-flash** return to GlassDeck alongside a pre-attached Home cover. |
+| **🖱️ 60fps Air Mouse Cursor** | Smooth floating pointer built for sideloaded non-TV apps featuring **`2× Play/Pause`** quick toggle, **Long-Press OK**, and **Smart Scroll**. |
+| **💾 One-Click Backup &amp; Restore** | Export and restore your full layout, preferences, dock order, and module configuration in one tap via `Download/GlassDeck/glassdeck-backup.json`. |
+| **🔄 GitHub OTA Self-Updater** | Silent 24-hour update checks directly against `AizenIndex/glassdeck` releases with a subtle indicator badge and in-app download &amp; install. |
+
+<br />
+
+<div align="center">
+  <img src="docs/assets/glass-divider.svg" alt="" width="880" />
+</div>
+
+## 🚀 Installation & Fire OS 7 Setup
+
+1. Download **`GlassDeck-v1.0.0.apk`** from the [**v1.0.0 Release**](https://github.com/AizenIndex/glassdeck/releases/tag/v1.0.0).
+2. Connect to your Fire TV over **ADB** and run:
 
 ```bash
 # 1. Install GlassDeck
@@ -56,20 +116,33 @@ adb shell settings put secure accessibility_enabled 1
 adb shell settings put global alarm_manager_constants min_futurity=0
 ```
 
-> **Note on unrooted Fire OS 7 Home button behavior:** Amazon Fire OS 7 protects the hardware Home key at the system level on unrooted devices. GlassDeck uses a pre-attached, first-frame-gated cover window to minimize the transition flash when pressing the hardware Home button, and provides **Long-Press Menu (`≡`)** as an instant, **0-flash** Home shortcut from anywhere.
+<details>
+  <summary><strong>ℹ️ Unrooted Fire OS 7 Home Button Behavior vs. Long-Press Menu (≡)</strong></summary>
+  <br />
 
----
+  Amazon Fire OS 7 protects the hardware **Home** key at the system level on unrooted devices. To give you the smoothest experience possible without root:
 
-## Release Verification
+  - **Hardware Home Button:** GlassDeck uses a pre-attached, first-frame-gated cover window to suppress the stock launcher flash as tightly as Fire OS 7 permits.
+  - **Long-Press Menu (`≡`) — Recommended:** Triggers an instant, **0-flash** return directly to GlassDeck from inside any app, completely bypassing the protected Home-key path.
 
-Verify the integrity of the official signed release APK using SHA-256:
+</details>
+
+<br />
+
+<div align="center">
+  <img src="docs/assets/glass-divider.svg" alt="" width="880" />
+</div>
+
+## 🔐 Release Verification
+
+Verify the integrity of the official signed release APK with **SHA-256** before installing:
 
 | Artifact | SHA-256 |
 | :--- | :--- |
 | `GlassDeck-v1.0.0.apk` | `5C80B0138F3FE79CA89A544A009617196D77419B04DA2ABC7632062F2953C305` |
 
 ```powershell
-# PowerShell
+# Windows PowerShell
 Get-FileHash .\GlassDeck-v1.0.0.apk -Algorithm SHA256
 ```
 
@@ -78,9 +151,13 @@ Get-FileHash .\GlassDeck-v1.0.0.apk -Algorithm SHA256
 sha256sum GlassDeck-v1.0.0.apk
 ```
 
----
+<br />
 
-## Building from Source
+<div align="center">
+  <img src="docs/assets/glass-divider.svg" alt="" width="880" />
+</div>
+
+## 🛠️ Building from Source
 
 Requires **JDK 17** and the **Android SDK** (`compileSdk 35`, `minSdk 26`).
 
@@ -93,26 +170,47 @@ cd glassdeck
 ./gradlew assembleDebug
 ```
 
-On Windows PowerShell, use `.\gradlew.bat assembleDebug`. The compiled debug APK will be generated under `app/build/outputs/apk/debug/`.
+On Windows PowerShell, run `.\gradlew.bat assembleDebug`. The compiled APK is written to `app/build/outputs/apk/debug/`.
 
-> **Note:** `keystore.properties` is optional and only required when building a signed release APK (`./gradlew assembleRelease`). Debug builds work out of the box without any signing configuration.
+> **Note:** `keystore.properties` is optional and only needed for signed release builds (`./gradlew assembleRelease`). Debug builds compile out of the box with no signing config required.
 
----
+<br />
 
-## Credits & Licenses
+<div align="center">
+  <img src="docs/assets/glass-divider.svg" alt="" width="880" />
+</div>
 
-GlassDeck is open-source software released under the **GNU General Public License v3.0 (GPL-3.0)**.
+## ☕ Support & Credits
 
-- **Application License:** [`LICENSE`](LICENSE) (GPL-3.0)
-- **Bundled Font License:** [`FONT-LICENSE-OFL.txt`](FONT-LICENSE-OFL.txt) (SIL Open Font License 1.1 — Outfit)
-- **Third-Party Attributions:** [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md) — credits [`ivantrj/firetv-glass-launcher`](https://github.com/ivantrj/firetv-glass-launcher) (MIT), [`Gathin23/cleanyourtv`](https://github.com/Gathin23/cleanyourtv) (MIT), **AndroidX RecyclerView** (Apache 2.0), **Open-Meteo** (CC BY 4.0), and **GeoNames**.
+<div align="center">
+  <img src="docs/assets/glassdeck-icon.png" alt="GlassDeck Icon" width="72" />
+  <br /><br />
 
----
+  <strong>GlassDeck</strong> is free, open-source software licensed under the <strong>GNU General Public License v3.0 (GPL-3.0)</strong>.
+  <br /><br />
 
-## Support
+  <a href="LICENSE"><code>LICENSE</code></a> &nbsp;&bull;&nbsp;
+  <a href="FONT-LICENSE-OFL.txt"><code>FONT-LICENSE-OFL.txt</code></a> &nbsp;&bull;&nbsp;
+  <a href="THIRD-PARTY-NOTICES.md"><code>THIRD-PARTY-NOTICES.md</code></a>
 
-If GlassDeck makes your Fire TV faster and cleaner, you can support ongoing development here:
+  <br /><br />
 
-<a href="https://buymeacoffee.com/aizenindex">
-  <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-aizenindex-FFDD00.svg?style=for-the-badge&amp;logo=buy-me-a-coffee&amp;logoColor=000000" alt="Buy Me a Coffee" />
-</a>
+  <sub>
+    Built with gratitude upon
+    <a href="https://github.com/ivantrj/firetv-glass-launcher"><code>ivantrj/firetv-glass-launcher</code></a> (MIT),
+    <a href="https://github.com/Gathin23/cleanyourtv"><code>Gathin23/cleanyourtv</code></a> (MIT),
+    <strong>AndroidX RecyclerView</strong> (Apache 2.0),
+    <strong>Outfit</strong> (SIL OFL 1.1),
+    <strong>Open-Meteo</strong> (CC BY 4.0), and
+    <strong>GeoNames</strong>.
+  </sub>
+
+  <br /><br />
+
+  <a href="https://buymeacoffee.com/aizenindex">
+    <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Buy Me a Coffee" />
+  </a>
+
+  <br /><br />
+  <sub>If GlassDeck makes your Fire TV faster and calmer, consider starring the repo or buying a coffee.</sub>
+</div>
