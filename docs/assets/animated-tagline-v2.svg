@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="60" viewBox="0 0 880 60" role="img" aria-label="GlassDeck highlights">
+  <defs>
+    <linearGradient id="glassBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#151e2a" stop-opacity="0.96" />
+      <stop offset="50%" stop-color="#101620" stop-opacity="0.96" />
+      <stop offset="100%" stop-color="#131c27" stop-opacity="0.96" />
+    </linearGradient>
+    <linearGradient id="topRim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c8e6ff" stop-opacity="0.06" />
+      <stop offset="50%" stop-color="#c8e6ff" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#c8e6ff" stop-opacity="0.06" />
+    </linearGradient>
+    <linearGradient id="topHighlight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.00" />
+    </linearGradient>
+    <linearGradient id="shimmerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0" />
+      <stop offset="38%" stop-color="#bae6fd" stop-opacity="0" />
+      <stop offset="50%" stop-color="#e0f2fe" stop-opacity="0.14" />
+      <stop offset="62%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="pillClip">
+      <rect x="0.75" y="0.75" width="878.5" height="58.5" rx="14" ry="14" />
+    </clipPath>
+    <style>
+      .label {
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif;
+        font-size: 16px;
+        font-weight: 600;
+        letter-spacing: 0.3px;
+        fill: #e8f1fb;
+        text-anchor: middle;
+      }
+      .slide {
+        opacity: 0;
+        animation: cycle 14s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      }
+      .s1 { animation-delay: 0s; }
+      .s2 { animation-delay: 3.5s; }
+      .s3 { animation-delay: 7s; }
+      .s4 { animation-delay: 10.5s; }
+
+      @keyframes cycle {
+        0%    { opacity: 0; transform: translateY(6px); }
+        4%    { opacity: 1; transform: translateY(0px); }
+        21%   { opacity: 1; transform: translateY(0px); }
+        25%   { opacity: 0; transform: translateY(-6px); }
+        100%  { opacity: 0; transform: translateY(-6px); }
+      }
+
+      .shimmer {
+        animation: sweep 5.5s ease-in-out infinite;
+      }
+
+      @keyframes sweep {
+        0%   { transform: translateX(-900px); }
+        55%  { transform: translateX(900px); }
+        100% { transform: translateX(900px); }
+      }
+
+      .dot {
+        fill: #64748b;
+        opacity: 0.40;
+        animation: dotPulse 14s ease-in-out infinite;
+      }
+      .d1 { animation-delay: 0s; }
+      .d2 { animation-delay: 3.5s; }
+      .d3 { animation-delay: 7s; }
+      .d4 { animation-delay: 10.5s; }
+
+      @keyframes dotPulse {
+        0%    { fill: #64748b; opacity: 0.40; }
+        3%    { fill: #7dd3fc; opacity: 1; }
+        22%   { fill: #7dd3fc; opacity: 1; }
+        25%   { fill: #64748b; opacity: 0.40; }
+        100%  { fill: #64748b; opacity: 0.40; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#pillClip)">
+    <rect x="0.75" y="0.75" width="878.5" height="58.5" rx="14" ry="14" fill="url(#glassBg)" />
+    <rect x="0.75" y="0.75" width="878.5" height="24" rx="14" ry="14" fill="url(#topHighlight)" />
+    <line x1="16" y1="1.25" x2="864" y2="1.25" stroke="url(#topRim)" stroke-width="1" />
+    <rect class="shimmer" x="0" y="-20" width="440" height="100" transform="skewX(-22)" fill="url(#shimmerGrad)" />
+
+    <g class="slide s1">
+      <text x="440" y="27" class="label">Frosted-Glass UI for Fire OS 7 &amp; Android TV</text>
+    </g>
+    <g class="slide s2">
+      <text x="440" y="27" class="label">Parallel Add-ons Store with Pause &amp; Resume</text>
+    </g>
+    <g class="slide s3">
+      <text x="440" y="27" class="label">Built-in RAM Booster &amp; Storage Cleaner</text>
+    </g>
+    <g class="slide s4">
+      <text x="440" y="27" class="label">60fps Air Mouse &#8226; Remote Remapper &#8226; GitHub OTA</text>
+    </g>
+
+    <circle class="dot d1" cx="419" cy="45" r="3" />
+    <circle class="dot d2" cx="433" cy="45" r="3" />
+    <circle class="dot d3" cx="447" cy="45" r="3" />
+    <circle class="dot d4" cx="461" cy="45" r="3" />
+  </g>
+
+  <rect x="0.75" y="0.75" width="878.5" height="58.5" rx="14" ry="14" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.2" />
+</svg>

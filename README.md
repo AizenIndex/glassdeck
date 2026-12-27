@@ -6,7 +6,7 @@
 
   <br />
 
-  <img src="docs/assets/animated-tagline.svg" alt="Frosted-Glass UI for Fire OS 7 &amp; Android TV • Parallel Add-ons Store with Pause &amp; Resume • Built-in RAM Booster &amp; Storage Cleaner • 60fps Air Mouse, Remote Remapper &amp; GitHub OTA" width="880" />
+  <img src="docs/assets/animated-tagline-v2.svg" alt="Frosted-Glass UI for Fire OS 7 &amp; Android TV • Parallel Add-ons Store with Pause &amp; Resume • Built-in RAM Booster &amp; Storage Cleaner • 60fps Air Mouse, Remote Remapper &amp; GitHub OTA" width="880" />
 
   <br /><br />
 
