@@ -4,11 +4,7 @@
     <img src="docs/assets/glassdeck-banner-v2.png" alt="GlassDeck — Frosted-Glass Home Launcher for Fire OS 7 &amp; Android TV" width="880" />
   </a>
 
-  <br />
-
-  <img src="docs/assets/animated-tagline-v2.svg" alt="Frosted-Glass UI for Fire OS 7 &amp; Android TV • Parallel Add-ons Store with Pause &amp; Resume • Built-in RAM Booster &amp; Storage Cleaner • 60fps Air Mouse, Remote Remapper &amp; GitHub OTA" width="880" />
-
-  <br /><br />
+  <p><strong>A sleek, frosted-glass home launcher engineered for Fire OS 7 &amp; Android TV.</strong></p>
 
   <p>
     <a href="https://github.com/AizenIndex/glassdeck/releases/latest">
